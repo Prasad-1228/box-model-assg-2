@@ -1,0 +1,68 @@
+.main{
+    
+    height: 500px;
+    
+}
+img{
+    width:100%;
+    height: 100%;
+}
+.main1{
+    text-align: center;
+}
+.child-1{
+    
+    display: inline-block;
+    padding: 50px;
+    width:250px;   
+    
+}
+.child-2{
+    text-align: left;
+    display: inline-block;
+    padding: 50px;
+    width:250px;
+
+}
+.main2{
+    text-align: center;
+}
+.child-3{
+    text-align: left;
+      display: inline-block;
+    padding: 50px;
+    width:250px; 
+}
+.child-4{
+      display: inline-block;
+    padding: 50px;
+    width:250px; 
+}
+.main3{
+    text-align: center;
+}
+.child-5{
+    width: 600px;
+    text-align: left;
+    display: inline-block;
+    
+}
+.child-5  h5{
+    color: blue;
+}
+
+input{
+    width: 100%;
+    height: 100%;
+}
+.main4{
+    text-align: center;
+    background-color: beige;
+    height: 50px;
+    padding: 40px;
+    margin-top: 40px;
+}
+.but{
+    padding: 20px 0px 20px 0px;
+
+}
